@@ -1,0 +1,268 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "winres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어(대한민국) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""winres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_BUSINESSCARDBOOKFORM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 394
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 216
+    END
+
+    IDD_TAKINGINFORM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 304
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 195
+    END
+
+    IDD_TAKINGOUTFORM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 304
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 198
+    END
+
+    IDD_FINDINGFORM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 304
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 242
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_BUSINESSCARDBOOKFORM DIALOGEX 0, 0, 401, 223
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "명함철"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "끼  우   기",IDC_BUTTON_TAKEIN,319,18,66,14
+    PUSHBUTTON      "꺼  내   기",IDC_BUTTON_TAKEOUT,319,35,66,14
+    PUSHBUTTON      "찾        기",IDC_BUTTON_FIND,319,52,66,14
+    PUSHBUTTON      "정 리 하 기",IDC_BUTTON_ARRANGE,319,69,66,14
+    PUSHBUTTON      "처음",IDC_BUTTON_FIRST,121,193,42,14
+    PUSHBUTTON      "이전",IDC_BUTTON_PREVIOUS,170,193,42,14
+    PUSHBUTTON      "다음",IDC_BUTTON_NEXT,221,193,42,14
+    PUSHBUTTON      "마지막",IDC_BUTTON_LAST,270,193,42,14
+    CONTROL         "",IDC_TREE_INDEXCARDSET,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | WS_BORDER | WS_HSCROLL | WS_TABSTOP,14,18,99,189
+    LTEXT           "",IDC_EDIT_PERSONALNAME,182,40,114,8
+    LTEXT           "",IDC_EDIT_POSITION,182,54,115,8
+    LTEXT           "",IDC_EDIT_CELLPHONENUMBER,182,67,112,8
+    GROUPBOX        "명함",IDC_STATIC_BUSINESSCARD,120,14,192,174
+    GROUPBOX        "개인",IDC_STATIC_PERSONAL,127,26,177,73
+    LTEXT           "성           명",IDC_STATIC_PERSONALNAME,135,40,44,8
+    LTEXT           "직           책",IDC_STATIC_POSITION,135,54,46,8
+    LTEXT           "휴대전화번호",IDC_STATIC_CELLPHONENUMBER,135,67,47,8
+    LTEXT           "이 메 일 주소",IDC_STATIC_EMAILADDRESS,135,81,44,8
+    GROUPBOX        "회사",IDC_STATIC_COMPANY,127,99,177,82
+    LTEXT           "상           호",IDC_STATIC_COMPANYNAME,135,110,44,8
+    LTEXT           "주           소",IDC_STATIC_ADDRESS,135,124,45,8
+    LTEXT           "전  화  번 호",IDC_STATIC_TELEPHONENUMBER,135,137,45,8
+    LTEXT           "팩  스  번 호",IDC_STATIC_FAXNUMBER,135,151,43,8
+    LTEXT           "U     R     L",IDC_STATIC_URL,135,165,41,8
+    LTEXT           "",IDC_EDIT_EMAILADDRESS,182,81,115,8
+    LTEXT           "",IDC_EDIT_COMPANYNAME,182,110,116,8
+    LTEXT           "",IDC_EDIT_ADDRESS,182,124,116,8
+    LTEXT           "",IDC_EDIT_TELEPHONENUMBER,182,137,114,8
+    LTEXT           "",IDC_EDIT_FAXNUMBER,182,151,117,8
+    LTEXT           "",IDC_EDIT_URL,182,165,116,8
+END
+
+IDD_TAKINGINFORM DIALOGEX 0, 0, 311, 202
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "끼우기"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_PERSONALNAME,80,37,40,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_POSITION,80,52,38,45,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_CELLPHONENUMBER,80,65,65,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_EMAILADDRESS,80,80,47,14,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_DOMAINADDRESS,138,81,58,65,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_COMPANYNAME,80,107,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ADDRESS,80,121,117,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_TELEPHONENUMBER,80,135,65,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_FAXNUMBER,80,149,65,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_URL,80,163,89,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "끼  우   기",IDC_BUTTON_TAKEIN,226,18,66,14
+    GROUPBOX        "명함",IDC_STATIC_BUSINESSCARD,18,14,192,174
+    GROUPBOX        "개인",IDC_STATIC_PERSONAL,25,26,177,73
+    LTEXT           "성           명",IDC_STATIC_PERSONALNAME,33,40,39,8
+    LTEXT           "직           책",IDC_STATIC_POSITION,33,54,39,8
+    LTEXT           "휴대전화번호",IDC_STATIC_CELLPHONENUMBER,33,67,45,8
+    LTEXT           "이 메 일 주소",IDC_STATIC_EMAILADDRESS,33,81,44,8
+    GROUPBOX        "회사",IDC_STATIC_COMPANY,25,99,177,82
+    LTEXT           "상           호",IDC_STATIC_COMPANYNAME,33,110,39,8
+    LTEXT           "주           소",IDC_STATIC_ADDRESS,33,124,39,8
+    LTEXT           "전  화  번 호",IDC_STATIC_TELEPHONENUMBER,33,137,43,8
+    LTEXT           "팩  스  번 호",IDC_STATIC_FAXNUMBER,33,151,46,8
+    LTEXT           "U     R     L",IDC_STATIC_URL,33,165,36,8
+    LTEXT           "@",IDC_STATIC_AT,129,83,8,8
+END
+
+IDD_TAKINGOUTFORM DIALOGEX 0, 0, 311, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "꺼내기"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "명함",IDC_STATIC_BUSINESSCARD,18,14,192,174
+    GROUPBOX        "개인",IDC_STATIC_PERSONAL,25,26,177,73
+    LTEXT           "성           명",IDC_STATIC_PERSONALNAME,33,40,39,8
+    LTEXT           "직           책",IDC_STATIC_POSITION,33,54,39,8
+    LTEXT           "휴대전화번호",IDC_STATIC_CELLPHONENUMBER,33,67,45,8
+    LTEXT           "이 메 일 주소",IDC_STATIC_EMAILADDRESS,33,81,45,8
+    GROUPBOX        "회사",IDC_STATIC_COMPANY,25,99,177,82
+    LTEXT           "상           호",IDC_STATIC_COMPANYNAME,33,110,39,8
+    LTEXT           "주           소",IDC_STATIC_ADDRESS,33,124,39,8
+    LTEXT           "전  화  번 호",IDC_STATIC_TELEPHONENUMBER,33,137,44,8
+    LTEXT           "팩  스  번 호",IDC_STATIC_FAXNUMBER,33,151,42,8
+    LTEXT           "U     R     L",IDC_STATIC_URL,33,165,36,8
+    LTEXT           "",IDC_EDIT_PERSONALNAME,78,40,114,8
+    LTEXT           "",IDC_EDIT_POSITION,78,54,115,8
+    LTEXT           "",IDC_EDIT_CELLPHONENUMBER,78,67,112,8
+    LTEXT           "",IDC_EDIT_EMAILADDRESS,78,81,115,8
+    LTEXT           "",IDC_EDIT_COMPANYNAME,78,110,116,8
+    LTEXT           "",IDC_EDIT_ADDRESS,78,124,116,8
+    LTEXT           "",IDC_EDIT_TELEPHONENUMBER,78,137,114,8
+    LTEXT           "",IDC_EDIT_FAXNUMBER,78,151,117,8
+    LTEXT           "",IDC_EDIT_URL,78,165,116,8
+END
+
+IDD_FINDINGFORM DIALOGEX 0, 0, 311, 249
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_NAME,78,22,40,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "찾        기",IDC_BUTTON_FIND,224,17,66,14
+    PUSHBUTTON      "선        택",IDC_BUTTON_SELECT,224,34,66,14
+    PUSHBUTTON      "처음",IDC_BUTTON_FIRST,17,223,42,14
+    PUSHBUTTON      "이전",IDC_BUTTON_PREVIOUS,66,223,42,14
+    PUSHBUTTON      "다음",IDC_BUTTON_NEXT,117,223,42,14
+    PUSHBUTTON      "마지막",IDC_BUTTON_LAST,166,223,42,14
+    GROUPBOX        "명함",IDC_STATIC_BUSINESSCARD,16,44,192,174
+    GROUPBOX        "개인",IDC_STATIC_PERSONAL,23,56,177,73
+    LTEXT           "성           명",IDC_STATIC_PERSONALNAME,31,70,39,8
+    LTEXT           "직           책",IDC_STATIC_POSITION,31,84,39,8
+    LTEXT           "휴대전화번호",IDC_STATIC_CELLPHONENUMBER,31,97,44,8
+    LTEXT           "이 메 일 주소",IDC_STATIC_EMAILADDRESS,31,111,44,8
+    GROUPBOX        "회사",IDC_STATIC_COMPANY,23,129,177,82
+    LTEXT           "상           호",IDC_STATIC_COMPANYNAME,31,140,39,8
+    LTEXT           "주           소",IDC_STATIC_ADDRESS,31,154,39,8
+    LTEXT           "전  화  번 호",IDC_STATIC_TELEPHONENUMBER,31,167,44,8
+    LTEXT           "팩  스  번 호",IDC_STATIC_FAXNUMBER,31,181,43,8
+    LTEXT           "U     R     L",IDC_STATIC_URL,31,195,36,8
+    GROUPBOX        "조건",IDC_STATIC_CONDITION,16,12,192,31
+    LTEXT           "성           명",IDC_STATIC_PERSONALNAME2,31,25,39,8
+    LTEXT           "",IDC_EDIT_PERSONALNAME,78,70,114,8
+    LTEXT           "",IDC_EDIT_POSITION,78,84,115,8
+    LTEXT           "",IDC_EDIT_CELLPHONENUMBER,78,97,112,8
+    LTEXT           "",IDC_EDIT_EMAILADDRESS,78,111,115,8
+    LTEXT           "",IDC_EDIT_COMPANYNAME,78,140,116,8
+    LTEXT           "",IDC_EDIT_ADDRESS,78,154,116,8
+    LTEXT           "",IDC_EDIT_TELEPHONENUMBER,78,167,114,8
+    LTEXT           "",IDC_EDIT_FAXNUMBER,78,181,117,8
+    LTEXT           "",IDC_EDIT_URL,78,195,116,8
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_BUSINESSCARDBOOKFORM AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_TAKINGINFORM AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_TAKINGOUTFORM AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_FINDINGFORM AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+#endif    // 한국어(대한민국) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
